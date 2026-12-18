@@ -1,0 +1,6 @@
+{
+  "name": "Rider Management",
+  "description": "Smart multi-platform rider order comparison, profit analysis, and earnings tracker for Uber, Rapido, and Porter riders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
